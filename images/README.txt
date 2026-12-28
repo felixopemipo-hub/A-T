@@ -1,0 +1,1 @@
+Hotel photographs supplied with the project, renamed for use by the website: exterior-day.webp, exterior-evening.webp, room.webp, guest-room.webp, pool.webp, terrace.webp, reception.webp, hallway.webp and hotel-sign.webp.
