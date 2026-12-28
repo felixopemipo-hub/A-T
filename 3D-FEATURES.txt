@@ -1,0 +1,10 @@
+3D EXPERIENCE ADDED
+
+- Layered 3D hero composition using the real room and pool photographs.
+- Pointer-responsive perspective movement on desktop.
+- Floating photo layers and animated orbit rings.
+- 3D hover tilt and depth on gallery images and selected content cards.
+- Scroll-triggered 3D reveal animations.
+- Mobile-friendly reduced-intensity effects and reduced-motion accessibility support.
+
+These are browser-based CSS 3D and JavaScript animations, not a fabricated 3D model of the hotel. The supplied hotel photographs remain authentic.
